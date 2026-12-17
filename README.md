@@ -9,15 +9,15 @@ Exam PDFs are not committed; each solution links directly to the official BIO ar
 **Run an individual Python solution** (reads the official Part (a) format from `stdin`):
 
 ```bash
-echo "E(OE) 3" | python3 bio/2024/q2.py
+echo "E(OE) 3" | python3 2024/q2.py
 # 350
 ```
 
 **Build and run a C++ solution** (default runs Part (a); pass `--part b` or `--part c` for written-part helpers):
 
 ```bash
-g++ -std=c++17 -O2 -o bio/2019/q2 bio/2019/q2.cpp
-echo "8 FL 9" | ./bio/2019/q2
+g++ -std=c++17 -O2 -o 2019/q2 2019/q2.cpp
+echo "8 FL 9" | ./2019/q2
 # (2,-1)
 ```
 
